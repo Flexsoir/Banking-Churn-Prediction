@@ -1,0 +1,5 @@
+customer_id,churn_probability,risk_tier,recommended_action
+SYN-DEMO-001,0.86,High,"Prioritise personalised outreach; understand inactivity drivers and recommend relevant transaction or digital-channel options."
+SYN-DEMO-002,0.57,Moderate,"Add to a monitored engagement queue; send relevant reminders or service education and review subsequent activity."
+SYN-DEMO-003,0.28,Low,"Use light-touch engagement and monitor for further activity decline."
+SYN-DEMO-004,0.09,Very Low,"Maintain the relationship and continue routine monitoring."
