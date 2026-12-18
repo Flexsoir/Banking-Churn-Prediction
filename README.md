@@ -57,6 +57,12 @@ High-risk threshold was capped at `0.70` after post-EDA. Other bands below are i
 | >= 0.20 and < 0.40 | Low | Use light-touch engagement and monitor for further decline. |
 | < 0.20 | Very Low | Maintain the relationship and continue routine monitoring. |
 
+## Interactive exploratory notebook
+
+The notebook at [notebooks/banking_customer_churn_eda_and_modeling.ipynb](notebooks/banking_customer_churn_eda_and_modeling.ipynb) is designed for public review. It includes synthetic data generation, churn-label logic, customer and digital-channel exploration, churn-rate comparisons, a correlation heatmap, Random Forest training, confusion matrix, ROC and precision-recall curves, feature importance, risk-tier scoring, and retention recommendations.
+
+Open it in GitHub to review the code, or launch it in [Google Colab](https://colab.research.google.com/) and run all cells to render the charts. All visualisations and metrics are based on synthetic records.
+
 ## Quick start
 
 ```bash
